@@ -1,16 +1,16 @@
 {
   "files": {
-    "main.css": "/edgemindlab.in/static/css/main.02bf8dbe.css",
-    "main.js": "/edgemindlab.in/static/js/main.7e2716fb.js",
+    "main.css": "/edgemindlab.in/static/css/main.9d4aaf19.css",
+    "main.js": "/edgemindlab.in/static/js/main.bd4b4508.js",
     "static/media/bg-classroom.jpg": "/edgemindlab.in/static/media/bg-classroom.56c6e8fd83063c9f0cac.jpg",
     "static/media/classroom.jpg": "/edgemindlab.in/static/media/classroom.d33d2127e8c9bdeadfa2.jpg",
     "static/media/profile.jpeg": "/edgemindlab.in/static/media/profile.8ae2636580c23d6758ae.jpeg",
     "index.html": "/edgemindlab.in/index.html",
-    "main.02bf8dbe.css.map": "/edgemindlab.in/static/css/main.02bf8dbe.css.map",
-    "main.7e2716fb.js.map": "/edgemindlab.in/static/js/main.7e2716fb.js.map"
+    "main.9d4aaf19.css.map": "/edgemindlab.in/static/css/main.9d4aaf19.css.map",
+    "main.bd4b4508.js.map": "/edgemindlab.in/static/js/main.bd4b4508.js.map"
   },
   "entrypoints": [
-    "static/css/main.02bf8dbe.css",
-    "static/js/main.7e2716fb.js"
+    "static/css/main.9d4aaf19.css",
+    "static/js/main.bd4b4508.js"
   ]
 }
